@@ -1,0 +1,23 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-color);
+}
+
+.auth-box {
+  width: 340px;
+}
+
+.auth-box h2 {
+  margin-bottom: 16px;
+  text-align: center;
+  color: var(--primary-color);
+}
+
+.auth-switch {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13px;
+}

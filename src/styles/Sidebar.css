@@ -1,0 +1,23 @@
+.sidebar {
+  width: 200px;
+  background-color: var(--sidebar-bg);
+  border-right: 1px solid var(--border-color);
+  padding: 20px 0;
+}
+
+.sidebar ul li a {
+  display: block;
+  padding: 10px 20px;
+  color: var(--text-color);
+  font-size: 14px;
+}
+
+.sidebar ul li a:hover {
+  background-color: #e2e6ec;
+}
+
+.sidebar ul li a.active {
+  background-color: var(--primary-color);
+  color: #fff;
+  font-weight: bold;
+}

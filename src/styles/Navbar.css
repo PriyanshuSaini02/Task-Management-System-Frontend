@@ -1,0 +1,28 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-brand {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-role {
+  background-color: var(--sidebar-bg);
+  padding: 3px 8px;
+  border-radius: 3px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
